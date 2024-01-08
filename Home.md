@@ -6,3 +6,4 @@ It is expected that the reader has a deep understanding of programming in genera
 [2. Follow the links](https://github.com/distributed-medical/VidiView_API/wiki/2.-Follow-the-links)
 
 [3. Content type](https://github.com/distributed-medical/VidiView_API/wiki/3.-Content-type)
+
