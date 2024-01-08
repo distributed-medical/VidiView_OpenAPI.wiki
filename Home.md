@@ -1,12 +1,12 @@
-# VidiView OpenAPI
+## VidiView OpenAPI
 
 The intended audience of this documentation are programmers that are developing applications that need to integrate with the VidiView System.
 It is expected that the reader has a deep understanding of programming in general, and is familiar with web services and the stateless nature of http applications.
 
-## NuGet distribution
+### NuGet distribution
 * VidiView.Api.DataModel (https://github.com/orgs/distributed-medical/packages/nuget/package/VidiView.Api.DataModel)
 
-## Documentations links (you can also find the pages in the sidebar to the right)
+### Documentations links (you can also find the pages in the sidebar to the right)
 [1. API description](https://github.com/distributed-medical/VidiView_API/wiki/1.-API-description)
 
 [2. Follow the links](https://github.com/distributed-medical/VidiView_API/wiki/2.-Follow-the-links)
