@@ -6,7 +6,7 @@ It is expected that the reader has a deep understanding of programming in genera
 ### NuGet distribution
 VidiView.Api.DataModel (https://github.com/orgs/distributed-medical/packages/nuget/package/VidiView.Api.DataModel)
 
-### Documentations links 
+### Documentation links 
 
 [1. API description](https://github.com/distributed-medical/VidiView_API/wiki/1.-API-description)
 
