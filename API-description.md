@@ -26,15 +26,15 @@ The real API key is built using the following pseudo code:
     `buffer[34-41] = utc time`
     `buffer[42..] = hash value`
 
-•	App-id will be a byte array value (16 bytes) that is received by Distributed Medical. This value must only be used by the specific application.
-•	Device-id length indicates the length of the device-id. 
-•	Device-id is a byte array value that uniquely identifies the device. The value is selected by the application and should remain unchanged for the lifetime of the application installation. This could be a GUID, or preferably a hardware-related token.
-•	UTC time is the number of seconds elapsed since 1970-01-01 in network byte order (big endian).
-•	Hash value is a SHA-256 hash value of the header data, concatenated with a secret key (also provided by Distributed Medical). 
+* App-id will be a byte array value (16 bytes) that is received by Distributed Medical. This value must only be used by the specific application.
+* Device-id length indicates the length of the device-id. 
+* Device-id is a byte array value that uniquely identifies the device. The value is selected by the application and should remain unchanged for the lifetime of the application installation. This could be a GUID, or preferably a hardware-related token.
+* UTC time is the number of seconds elapsed since 1970-01-01 in network byte order (big endian).
+* Hash value is a SHA-256 hash value of the header data, concatenated with a secret key (also provided by Distributed Medical). 
 
 The following code shows the values of a valid generated API-key:
 
-`[TestMethod]
+    `[TestMethod]
         public void Create_Header_Api_Doc_Example()
         {
             // These values are presented in an example in the API documentation
@@ -89,4 +89,15 @@ From this, we can deduct that the user may enter a very specific address includi
 
 The response should be treated in the following manner:
 * 200 OK: Expect the response to be a service response. If not parsable as expected Json response, display error message to user.
+* 30x Redirected: If the Location header contains an idp= query parameter, expect this redirect to indicate an external IdP to be used for authentication before calling the API. See paragraph 7.7 below.
+* 400 Bad request: Display error message to user
+* 404 Not found:
+    * If the path part isn’t /vidiview/api/, retry using the default path.
+    * Display error message to user.
+* 503 Service unavailable: 
+    * If the path part isn’t /vidiview/api/, retry using the default path.
+    * The VidiView Service is probably not available due to maintenance. 
+        * Try to get additional maintenance information. 
+        * Display error message to user.
+
 
