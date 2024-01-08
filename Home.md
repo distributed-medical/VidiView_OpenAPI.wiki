@@ -12,3 +12,9 @@ It is expected that the reader has a deep understanding of programming in genera
 
 [3. Content type](https://github.com/distributed-medical/VidiView_API/wiki/3.-Content-type)
 
+[4. Errors](https://github.com/distributed-medical/VidiView_API/wiki/4.-Errors)
+
+[5. Authentication](https://github.com/distributed-medical/VidiView_API/wiki/5.-Authentication)
+
+
+
