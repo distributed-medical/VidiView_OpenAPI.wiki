@@ -8,15 +8,15 @@ VidiView.Api.DataModel (https://github.com/orgs/distributed-medical/packages/nug
 
 ### Documentation links 
 
-[1. API description](https://github.com/distributed-medical/VidiView_API/wiki/1.-API-description)
+[1. API description](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/1.-API-description)
 
-[2. Follow the links](https://github.com/distributed-medical/VidiView_API/wiki/2.-Follow-the-links)
+[2. Follow the links](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/2.-Follow-the-links)
 
-[3. Content type](https://github.com/distributed-medical/VidiView_API/wiki/3.-Content-type)
+[3. Content type](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/3.-Content-type)
 
-[4. Errors](https://github.com/distributed-medical/VidiView_API/wiki/4.-Errors)
+[4. Errors](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/4.-Errors)
 
-[5. Authentication](https://github.com/distributed-medical/VidiView_API/wiki/5.-Authentication)
+[5. Authentication](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/5.-Authentication)
 
 
 
