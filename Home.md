@@ -13,7 +13,7 @@ This package contains helper functions to access the VidiView Server's API.
 
 ### Table of contents
 
-[1. API description](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/1.-API-description)
+[1. Getting started](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/1.-Getting-started)
 
 [2. Follow the links](https://github.com/distributed-medical/VidiView_OpenAPI/wiki/2.-Follow-the-links)
 
